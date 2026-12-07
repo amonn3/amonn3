@@ -18,7 +18,10 @@ I'm Amon, a Brazilian senior software engineer focused on AI solutions. I build 
     <source media="(prefers-color-scheme: dark)" srcset="https://portfolio-amon-nu.vercel.app/api/cards/stats?theme=dark">
     <img height="165" src="https://portfolio-amon-nu.vercel.app/api/cards/stats" alt="GitHub stats">
   </picture>
-  <img height="165" src="https://streak-stats.demolab.com?user=amonn3&hide_border=true&background=FFFFFF00&ring=8957E5&fire=8957E5&currStreakLabel=8957E5&sideLabels=8957E5&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8957E5" alt="Streak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://portfolio-amon-nu.vercel.app/api/cards/streak?theme=dark">
+    <img height="165" src="https://portfolio-amon-nu.vercel.app/api/cards/streak" alt="Contribution streak">
+  </picture>
 </p>
 <p align="center">
   <picture>
